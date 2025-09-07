@@ -1,0 +1,109 @@
+/* src/pages/VirtualTour.css */
+
+/* Header section with background image */
+.virtual-tour-header {
+  background-image: url('/src/assets/images/virtual-tour-header.jpg'); /* Replace with your header image */
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+  color: white;
+  text-align: center;
+  position: relative;
+  animation: fadeInHeader 2s ease-out;
+}
+
+.virtual-tour-header .section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+  letter-spacing: 2px;
+  z-index: 1;
+  animation: slideInTitle 1s ease-out;
+}
+
+.virtual-tour-section {
+  background-color: #f4f4f4;
+  padding: 60px 0;
+}
+
+/* Fade-in animation for the header */
+@keyframes fadeInHeader {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Slide-in animation for the title */
+@keyframes slideInTitle {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Card Layout */
+.tour-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  opacity: 0;
+  animation: fadeInCard 1s ease-out forwards;
+}
+
+.tour-card:hover {
+  transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+.tour-card .card-img-top {
+  object-fit: cover;
+  height: 200px;
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.tour-card:hover .card-img-top {
+  transform: scale(1.1); /* Slight zoom on the image when hovering over the card */
+}
+
+.tour-card .card-body {
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.tour-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.tour-card .btn-primary {
+  background-color: #008cba;
+  border: none;
+  padding: 8px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.tour-card .btn-primary:hover {
+  background-color: #005f72;
+}
+
+/* Fade-in animation for cards */
+@keyframes fadeInCard {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
